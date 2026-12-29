@@ -1,0 +1,31 @@
+{
+  "name": "qltnddt-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bộ kiểm thử tự động QLTNDDT – Playwright + TypeScript (POM, DDT, Allure/HTML report)",
+  "scripts": {
+    "pretest": "node -e \"for (const d of ['allure-results','test-results','playwright-report']) require('fs').rmSync(d,{recursive:true,force:true})\"",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:auth": "playwright test tests/auth",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ci": "playwright test --reporter=line,html,allure-playwright",
+    "report:html": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report",
+    "typecheck": "tsc --noEmit",
+    "tc:coverage": "ts-node scripts/tc-coverage.ts",
+    "tc:manual": "ts-node scripts/gen-manual.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.0",
+    "allure-commandline": "^2.32.0",
+    "allure-playwright": "^3.0.0",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0",
+    "winston": "^3.17.0",
+    "xlsx": "^0.18.5"
+  }
+}

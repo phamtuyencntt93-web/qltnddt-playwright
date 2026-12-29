@@ -1,0 +1,5 @@
+[
+  { "key": "SUPER_ADMIN",  "note": "Supper admin – Quản trị nền tảng (ht1)" },
+  { "key": "TENANT_ADMIN", "note": "TENANT admin – Quản trị trường (mamnon.admin)" },
+  { "key": "USER_TC",      "note": "Người dùng 3 phân hệ – Trường chính" }
+]

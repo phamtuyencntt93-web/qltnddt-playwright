@@ -1,0 +1,16 @@
+{
+  "MSG-001": { "text": "", "note": "Đã lưu thông tin (toast thành công)" },
+  "MSG-002": { "text": "Vui lòng nhập", "note": "Bắt buộc nhập – phần chung của thông báo" },
+  "MSG-003": { "text": "tối đa", "note": "Vượt độ dài" },
+  "MSG-004": { "text": "", "note": "Sai định dạng email" },
+  "MSG-005": { "text": "không có quyền", "note": "Không có quyền" },
+  "MSG-101": { "text": "", "note": "Mã trường chính đã tồn tại" },
+  "MSG-601": { "text": "tên đăng nhập hoặc mật khẩu không chính xác", "note": "Đăng nhập sai (không cho biết thông tin nào sai)" },
+  "MSG-602": { "text": "sai mật khẩu 5 lần", "note": "Tạm chặn sau 5 lần sai" },
+  "MSG-603": { "text": "chưa kích hoạt", "note": "Tài khoản chưa kích hoạt" },
+  "MSG-604": { "text": "không còn hoạt động", "note": "Tài khoản bị khóa/vô hiệu" },
+  "MSG-605": { "text": "đang bị khóa", "note": "Trường chính bị khóa" },
+  "MSG-608": { "text": "Phiên làm việc đã kết thúc", "note": "Phiên đã kết thúc" },
+  "MSG-901": { "text": "", "note": "Mã địa danh đã tồn tại" },
+  "MSG-1241": { "text": "", "note": "Mã danh mục thư viện trùng" }
+}

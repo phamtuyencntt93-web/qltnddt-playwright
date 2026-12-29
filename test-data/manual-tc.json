@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "TC_CN02_01",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhậpt – Đăng nhập với tài khoản hợp lệ"
+ },
+ {
+  "id": "TC_CN02_02",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: Kiểm tra mã trường không hợp lệ"
+ },
+ {
+  "id": "TC_CN02_03",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: Đang bị tạm chặn theo BR-SYS-24 (Nhập sai mật khẩu quá số lần quy định)"
+ },
+ {
+  "id": "TC_CN02_04",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: UserStatus = 'Pending' (Đăng nhập bằng tài khoản đang chờ kích hoạt)"
+ },
+ {
+  "id": "TC_CN02_05",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập, đăng xuất – Đăng nhập: Mật khẩu không khớp PasswordHash"
+ },
+ {
+  "id": "TC_CN02_06",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: UserStatus là Locked hoặc Disabled (Tài khoản bị khóa hặc bi ngưng hoạt động)"
+ },
+ {
+  "id": "TC_CN02_07",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập, đăng xuất – Đăng nhập: Không phải SUPER_ADMIN và Trường chính có TRANGTHAI = 0 (Trường chính bị khóa)"
+ },
+ {
+  "id": "TC_CN02_08",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập, đăng xuất – Đăng nhập: Role USER và kỳ hiện hành (BR-SYS-21): Thuê bao có hiệu lực ở trạng thái Tạm ngưng"
+ },
+ {
+  "id": "TC_CN02_09",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: Kiểm tra hiển thị chức năng theo quyền sử dụng"
+ },
+ {
+  "id": "TC_CN02_10",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: TENANT_ADMIN, USER(tài khoản chưa được cấp phân hệ)"
+ },
+ {
+  "id": "TC_CN02_11",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập, đăng xuất – Đăng nhập: Kỳ hiện hành không ở trạng thái Đang hiệu lực, hoặc Trường chính chưa có kỳ (thuê bao hết hạn)"
+ },
+ {
+  "id": "TC_CN02_12",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập: Đơn vị của tài khoản là phân hiệu có PHANHIEU.TRANGTHAI = 0 ( Phân hiệu ngừng hoạt động)"
+ },
+ {
+  "id": "TC_CN02_13",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Duy trì phiên đăng nhập"
+ },
+ {
+  "id": "TC_CN02_14",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Duy trì phiên: Không đạt"
+ },
+ {
+  "id": "TC_CN02_15",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Duy trì phiên: Phiên bị kết thúc từ chức năng khác (khóa tài khoản, khóa Trường chính…)"
+ },
+ {
+  "id": "TC_CN02_16",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Đăng xuất"
+ },
+ {
+  "id": "TC_CN02_17",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập–Đăng nhập với dữ liệu sai"
+ },
+ {
+  "id": "TC_CN02_18",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Tài khoản thuộc phân hiệu nhập mã phân hiệu thay vì mã Trường chính"
+ },
+ {
+  "id": "TC_CN02_21",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Phân quyền: Mọi role. Tài khoản SUPER_ADMIN để trống mã Trường chính (BR-SYS-04)."
+ },
+ {
+  "id": "TC_CN02_22",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Phân quyền: Phiên lưu Trường chính, đơn vị, role, phân hệ có hiệu lực của tài khoản; mọi ch…"
+ },
+ {
+  "id": "TC_CN02_23",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CN02_24",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Biên độ dài “Mã Trường chính”: Hiểm tra độ dài trường (>=50 ký tự)"
+ },
+ {
+  "id": "TC_CN02_25",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Bỏ trống trường bắt buộc “Tên đăng nhập”"
+ },
+ {
+  "id": "TC_CN02_26",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Biên độ dài “Tên đăng nhập”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CN02_27",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Bỏ trống trường bắt buộc “Mật khẩu”"
+ },
+ {
+  "id": "TC_CN02_28",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Kiểm tra khoảng trắng đầu cuối ở các trường"
+ },
+ {
+  "id": "TC_CN02_29",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Kiểm tra chỉ nhập khoảng trắng ở các trường"
+ },
+ {
+  "id": "TC_CN02_30",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Định dạng trường mã trường chính"
+ },
+ {
+  "id": "TC_CN02_31",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Định dạng trường mật khẩu"
+ },
+ {
+  "id": "TC_CN02_32",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng nhập – Định dạng trường Tên đăng nhập"
+ },
+ {
+  "id": "TC_CN02_33",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Kiểm tra đăng xuất thành công theo luồng chính"
+ },
+ {
+  "id": "TC_CN02_34",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Kiểm tra chuyển hướng về trang đăng nhập"
+ },
+ {
+  "id": "TC_CN02_35",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Truy cập Dashboard bằng nút Back sau đăng xuất"
+ },
+ {
+  "id": "TC_CN02_36",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Refresh Dashboard sau đăng xuất"
+ },
+ {
+  "id": "TC_CN02_37",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất –Truy cập URL Dashboard trực tiếp sau logout"
+ },
+ {
+  "id": "TC_CN02_38",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Truy cập URL chức năng trực tiếp sau logout"
+ },
+ {
+  "id": "TC_CN02_39",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng xuất khi đang ở Trang chủ"
+ },
+ {
+  "id": "TC_CN02_40",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng xuất khi đang ở màn hình Danh mục"
+ },
+ {
+  "id": "TC_CN02_41",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng xuất khi đang ở màn hình Báo cáo"
+ },
+ {
+  "id": "TC_CN02_42",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng xuất khi đang mở nhiều tab"
+ },
+ {
+  "id": "TC_CN02_43",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Logout khi mất kết nối Internet"
+ },
+ {
+  "id": "TC_CN02_45",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng xuất nhiều lần liên tiếp"
+ },
+ {
+  "id": "TC_CN02_46",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Kiểm tra đăng xuất - trường hợp: Phiên hết hạn"
+ },
+ {
+  "id": "TC_CN02_48",
+  "sheet": "TC_dangnhapdangxuat",
+  "name": "Đăng xuất – Đăng nhập lại sau khi logout"
+ },
+ {
+  "id": "TC_PL01_01",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Tra cứu"
+ },
+ {
+  "id": "TC_PL01_02",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Tạo mới"
+ },
+ {
+  "id": "TC_PL01_03",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Sửa"
+ },
+ {
+  "id": "TC_PL01_04",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Bấm “Hủy” khi đã nhập hoặc sửa dữ liệu"
+ },
+ {
+  "id": "TC_PL01_05",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Hai người cùng tạo một mã trong cùng thời điểm"
+ },
+ {
+  "id": "TC_PL01_06",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Lỗi khi ghi bất kỳ dòng nào trong bước B4: ghi trong 1 giao dịch: 1 dòng NHATRUONG, 1 dòng thiết lập đơn vị (TLDLHT), 1 dòng nh"
+ },
+ {
+  "id": "TC_PL01_07",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Hai người cùng sửa một Trường chính"
+ },
+ {
+  "id": "TC_PL01_08",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL01_09",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Phân quyền: Chỉ SUPER_ADMIN. Thấy toàn bộ Trường chính trên hệ thống."
+ },
+ {
+  "id": "TC_PL01_10",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Phân quyền: TENANT_ADMIN, USER không thấy menu; gọi trực tiếp chức năng thì hệ thống từ chố…"
+ },
+ {
+  "id": "TC_PL01_11",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Phân quyền: Quản trị Trường chính sửa thông tin liên hệ của Trường chính mình ở chức năng S…"
+ },
+ {
+  "id": "TC_PL01_12",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo, sửa, tra cứu Trường chính – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL01_13",
+  "sheet": "TC_nhatruong",
+  "name": "Danh sách Trường chính – Bộ lọc danh sách: Từ khóa, Tỉnh/TP, Cấp học, Thuê bao, Trạng thái"
+ },
+ {
+  "id": "TC_PL01_14",
+  "sheet": "TC_nhatruong",
+  "name": "Danh sách Trường chính – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_PL01_15",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_PL01_16",
+  "sheet": "TC_nhatruong",
+  "name": "Danh sách Trường chính – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL01_17",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL01_18",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Mã số nhà trường”"
+ },
+ {
+  "id": "TC_PL01_19",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Mã số nhà trường”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_20",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Trùng “Mã số nhà trường” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_PL01_21",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Tên nhà trường”"
+ },
+ {
+  "id": "TC_PL01_22",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Tên nhà trường”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_23",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Tên viết tắt”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_24",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Mã quan hệ ngân sách”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_25",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Loại trường”"
+ },
+ {
+  "id": "TC_PL01_26",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Ràng buộc “Loại trường”: Công lập / Tư thục / Dân lập"
+ },
+ {
+  "id": "TC_PL01_27",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Cấp học”"
+ },
+ {
+  "id": "TC_PL01_28",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Ràng buộc “Cấp học”: Cấp học đang sử dụng trong danh mục cấp học (BR-SYS-39)"
+ },
+ {
+  "id": "TC_PL01_29",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Hình thức quản lý”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_30",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Tỉnh/TP”"
+ },
+ {
+  "id": "TC_PL01_31",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Ràng buộc “Tỉnh/TP”: Từ DMDIADANH"
+ },
+ {
+  "id": "TC_PL01_32",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Xã/Phường”"
+ },
+ {
+  "id": "TC_PL01_33",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Ràng buộc “Xã/Phường”: Lọc theo Tỉnh/TP đã chọn"
+ },
+ {
+  "id": "TC_PL01_34",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Địa chỉ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_35",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Người đứng đầu”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_36",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Chức vụ đại diện”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_37",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Điện thoại”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_38",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Bỏ trống trường bắt buộc “Email”"
+ },
+ {
+  "id": "TC_PL01_39",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Email”: 254 ký tự hợp lệ, 255 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_40",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Ràng buộc “Email”: đúng định dạng email"
+ },
+ {
+  "id": "TC_PL01_41",
+  "sheet": "TC_nhatruong",
+  "name": "Thông tin Trường chính – Biên độ dài “Bộ phận DTSoft phụ trách”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_42",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Biên độ dài “Gói”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL01_43",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Bỏ trống trường bắt buộc “Phân hệ”"
+ },
+ {
+  "id": "TC_PL01_44",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Ràng buộc “Phân hệ”: Ít nhất 1 (MSG-203); ô SGK miễn phí khóa khi cấp học của Trường chính…"
+ },
+ {
+  "id": "TC_PL01_45",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Bỏ trống trường bắt buộc “Từ ngày”"
+ },
+ {
+  "id": "TC_PL01_46",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Ràng buộc “Từ ngày”: dd/mm/yyyy"
+ },
+ {
+  "id": "TC_PL01_47",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Bỏ trống trường bắt buộc “Đến ngày”"
+ },
+ {
+  "id": "TC_PL01_48",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Ràng buộc “Đến ngày”: Sau từ ngày (MSG-202)"
+ },
+ {
+  "id": "TC_PL01_49",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Bỏ trống trường bắt buộc “Số tài khoản tối đa”"
+ },
+ {
+  "id": "TC_PL01_50",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Ràng buộc “Số tài khoản tối đa”: ≥ 1 (MSG-204)"
+ },
+ {
+  "id": "TC_PL01_51",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Bỏ trống trường bắt buộc “Số phân hiệu tối đa”"
+ },
+ {
+  "id": "TC_PL01_52",
+  "sheet": "TC_nhatruong",
+  "name": "Thuê bao của một Trường chính – Ràng buộc “Số phân hiệu tối đa”: ≥ 0 (MSG-205)"
+ },
+ {
+  "id": "TC_PL02_01",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Khóa"
+ },
+ {
+  "id": "TC_PL02_02",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Mở khóa"
+ },
+ {
+  "id": "TC_PL02_03",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Trong thời gian khóa, Quản trị nền tảng vẫn sửa thông tin Trường chính, thêm và điều chỉnh thu…"
+ },
+ {
+  "id": "TC_PL02_04",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL02_05",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Phân quyền: Chỉ SUPER_ADMIN, mọi Trường chính."
+ },
+ {
+  "id": "TC_PL02_06",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL02_07",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Ngoại lệ: Sửa thông tin, thêm kỳ thuê bao THCS-A"
+ },
+ {
+  "id": "TC_PL02_08",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Luồng chính: thcsa.tv01 đăng nhập đúng"
+ },
+ {
+  "id": "TC_PL02_09",
+  "sheet": "TC_nhatruong",
+  "name": "Khóa, mở khóa Trường chính – Luồng chính: Mở khóa THCS-A"
+ },
+ {
+  "id": "TC_PL03_01",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – luồng chính"
+ },
+ {
+  "id": "TC_PL03_02",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Bấm “Hủy” khi đã nhập dữ liệu"
+ },
+ {
+  "id": "TC_PL03_03",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL03_04",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Phân quyền: Chỉ SUPER_ADMIN."
+ },
+ {
+  "id": "TC_PL03_05",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Phân quyền: Quản trị Trường chính xem kỳ thuê bao hiện tại của Trường chính mình ở SYS-TC-0…"
+ },
+ {
+  "id": "TC_PL03_06",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL03_07",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Kiểm tra hợp lệ: Thêm kỳ 01/06/2027 – 31/05/2028"
+ },
+ {
+  "id": "TC_PL03_08",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Biên: Thêm kỳ 01/09/2027 – 31/08/2028"
+ },
+ {
+  "id": "TC_PL03_09",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Biên: Thêm kỳ 31/08/2027 – 31/08/2028"
+ },
+ {
+  "id": "TC_PL03_10",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Trường chính bị khóa: Thêm kỳ hợp lệ"
+ },
+ {
+  "id": "TC_PL03_11",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Biên ngày: Mở S-SYS-03"
+ },
+ {
+  "id": "TC_PL03_12",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Trạng thái kỳ: Mở S-SYS-03"
+ },
+ {
+  "id": "TC_PL03_13",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Biên ngày: Mở S-SYS-03"
+ },
+ {
+  "id": "TC_PL03_14",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Không có quyền: Gọi trực tiếp chức năng tạo kỳ thuê bao"
+ },
+ {
+  "id": "TC_PL03_15",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo thuê bao – Kiểm tra hợp lệ: Số tài khoản tối đa = 0"
+ },
+ {
+  "id": "TC_PL04_01",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – luồng chính"
+ },
+ {
+  "id": "TC_PL04_02",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – luồng chính: Bỏ một phân hệ đang có tài khoản được cấp"
+ },
+ {
+  "id": "TC_PL04_03",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Bấm “Hủy” khi đã sửa"
+ },
+ {
+  "id": "TC_PL04_04",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Gia hạn bằng kỳ mới tiếp sau: dùng SYS-PL-03."
+ },
+ {
+  "id": "TC_PL04_05",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL04_06",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Phân quyền: Chỉ SUPER_ADMIN, mọi Trường chính, kể cả Trường chính đang khóa."
+ },
+ {
+  "id": "TC_PL04_07",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL04_08",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Luồng chính: Sửa K2, số tài khoản 40, Lưu"
+ },
+ {
+  "id": "TC_PL04_09",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Luồng chính: Sửa K2, đến ngày 31/12/2027"
+ },
+ {
+  "id": "TC_PL04_10",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Phạm vi sửa: Mở sửa K2"
+ },
+ {
+  "id": "TC_PL04_11",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Phạm vi sửa: Mở sửa K3"
+ },
+ {
+  "id": "TC_PL04_12",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Giảm giới hạn: Sửa K2 số tài khoản 25"
+ },
+ {
+  "id": "TC_PL04_13",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Bỏ phân hệ: Bỏ Thiết bị khỏi K2"
+ },
+ {
+  "id": "TC_PL04_14",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Kiểm tra hợp lệ: Sửa K2 đến ngày 31/12/2027 (chồng K3)"
+ },
+ {
+  "id": "TC_PL04_15",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Kiểm tra hợp lệ: Sửa K2 đến ngày 12/11/2026"
+ },
+ {
+  "id": "TC_PL04_16",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Kiểm tra hợp lệ: Sửa K3 đến ngày 01/08/2027 (trước từ ngày)"
+ },
+ {
+  "id": "TC_PL04_17",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Giảm giới hạn: Sửa K2 số phân hiệu 1, chọn Không ở MSG-804"
+ },
+ {
+  "id": "TC_PL04_18",
+  "sheet": "TC_nhatruong",
+  "name": "Gia hạn, điều chỉnh thuê bao – Trạng thái: K1"
+ },
+ {
+  "id": "TC_PL05_01",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Tạm ngưng"
+ },
+ {
+  "id": "TC_PL05_02",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Khôi phục"
+ },
+ {
+  "id": "TC_PL05_03",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL05_04",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Phân quyền: Chỉ SUPER_ADMIN, mọi Trường chính."
+ },
+ {
+  "id": "TC_PL05_05",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL05_06",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Luồng chính: thcsa.tv01 đăng nhập; thcsa.admin đăng nhập"
+ },
+ {
+  "id": "TC_PL05_07",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Luồng chính: Tạm ngưng K2, lý do “Chưa thanh toán”"
+ },
+ {
+  "id": "TC_PL05_08",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Luồng chính: Khôi phục K2"
+ },
+ {
+  "id": "TC_PL05_09",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Luồng chính: Tạm ngưng K3"
+ },
+ {
+  "id": "TC_PL05_10",
+  "sheet": "TC_nhatruong",
+  "name": "Tạm ngưng, khôi phục thuê bao – Kiểm tra hợp lệ: Lý do 501 ký tự"
+ },
+ {
+  "id": "TC_PL06_01",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Theo dõi"
+ },
+ {
+  "id": "TC_PL06_02",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Email nhắc tự động (BR-SYS-29)"
+ },
+ {
+  "id": "TC_PL06_03",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Trường chính không có Quản trị Trường chính Hoạt động"
+ },
+ {
+  "id": "TC_PL06_04",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Gửi lỗi một địa chỉ"
+ },
+ {
+  "id": "TC_PL06_05",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Tài khoản không phải SUPER_ADMIN mở màn hình"
+ },
+ {
+  "id": "TC_PL06_06",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Phân quyền: Màn hình: chỉ SUPER_ADMIN, mọi Trường chính."
+ },
+ {
+  "id": "TC_PL06_07",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Phân quyền: Email nhắc: hệ thống tự gửi, người nhận là Quản trị Trường chính (TENANT_ADMIN…"
+ },
+ {
+  "id": "TC_PL06_08",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi hạn thuê bao – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL06_09",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi thuê bao – Bộ lọc danh sách: Còn lại, Trạng thái kỳ, Tỉnh/TP, Bộ phận DTSoft phụ trách, Từ khóa"
+ },
+ {
+  "id": "TC_PL06_10",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi thuê bao – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_PL06_11",
+  "sheet": "TC_nhatruong",
+  "name": "Theo dõi thuê bao – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL07_01",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – luồng chính"
+ },
+ {
+  "id": "TC_PL07_02",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Gửi email lỗi"
+ },
+ {
+  "id": "TC_PL07_03",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Bấm “Hủy” khi đã nhập dữ liệu"
+ },
+ {
+  "id": "TC_PL07_04",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Tài khoản không phải SUPER_ADMIN"
+ },
+ {
+  "id": "TC_PL07_05",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Phân quyền: Chỉ SUPER_ADMIN."
+ },
+ {
+  "id": "TC_PL07_06",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Phân quyền: Tài khoản tạo ra có role TENANT_ADMIN, thuộc Trường chính của Trường chính đang…"
+ },
+ {
+  "id": "TC_PL07_07",
+  "sheet": "TC_nhatruong",
+  "name": "Tạo tài khoản Quản trị Trường chính – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL07_08",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Bỏ trống trường bắt buộc “Trường chính”"
+ },
+ {
+  "id": "TC_PL07_09",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Ràng buộc “Trường chính”: Trường chính TRANGTHAI = 1 (MSG-103)"
+ },
+ {
+  "id": "TC_PL07_10",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Bỏ trống trường bắt buộc “Họ tên”"
+ },
+ {
+  "id": "TC_PL07_11",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Biên độ dài “Họ tên”: 200 ký tự hợp lệ, 201 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL07_12",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Bỏ trống trường bắt buộc “Tên đăng nhập”"
+ },
+ {
+  "id": "TC_PL07_13",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Biên độ dài “Tên đăng nhập”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL07_14",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Trùng “Tên đăng nhập” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_PL07_15",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Bỏ trống trường bắt buộc “Email”"
+ },
+ {
+  "id": "TC_PL07_16",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Biên độ dài “Email”: 200 ký tự hợp lệ, 201 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL07_17",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Trùng “Email” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_PL07_18",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Ràng buộc “Email”: đúng định dạng"
+ },
+ {
+  "id": "TC_PL07_19",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Biên độ dài “Điện thoại”: 30 ký tự hợp lệ, 31 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL07_20",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Biên độ dài “Chức vụ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL07_21",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Bộ lọc danh sách: Từ khóa, Trường chính, Trạng thái"
+ },
+ {
+  "id": "TC_PL07_22",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_PL07_23",
+  "sheet": "TC_nhatruong",
+  "name": "Tài khoản quản trị – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL08_01",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Tra cứu"
+ },
+ {
+  "id": "TC_PL08_02",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Thêm"
+ },
+ {
+  "id": "TC_PL08_03",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Sửa"
+ },
+ {
+  "id": "TC_PL08_04",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Ẩn, hiện"
+ },
+ {
+  "id": "TC_PL08_05",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_PL08_06",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Sửa một Trường chính đang lưu Xã/Phường đã ẩn: giữ giá trị cũ, hiện kèm “(đã ẩn)”; đổi sang gi…"
+ },
+ {
+  "id": "TC_PL08_07",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Tài khoản không phải SUPER_ADMIN gọi thêm, sửa, ẩn"
+ },
+ {
+  "id": "TC_PL08_08",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Phân quyền: Thêm, sửa, ẩn: chỉ SUPER_ADMIN."
+ },
+ {
+  "id": "TC_PL08_09",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Phân quyền: Mọi tài khoản dùng danh mục ở các ô chọn Tỉnh/TP, Xã/Phường; chỉ thấy địa danh…"
+ },
+ {
+  "id": "TC_PL08_10",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL08_11",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bỏ trống trường bắt buộc “Mã địa danh”"
+ },
+ {
+  "id": "TC_PL08_12",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Biên độ dài “Mã địa danh”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL08_13",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Trùng “Mã địa danh” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_PL08_14",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bỏ trống trường bắt buộc “Tỉnh/TP”"
+ },
+ {
+  "id": "TC_PL08_15",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Biên độ dài “Tỉnh/TP”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL08_16",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bỏ trống trường bắt buộc “Xã/Phường”"
+ },
+ {
+  "id": "TC_PL08_17",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Biên độ dài “Xã/Phường”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL08_18",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bỏ trống trường bắt buộc “Loại”"
+ },
+ {
+  "id": "TC_PL08_19",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Ràng buộc “Loại”: Xã / Phường / Đặc khu"
+ },
+ {
+  "id": "TC_PL08_20",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Ràng buộc “Thứ tự Tỉnh/TP, thứ tự Xã/Phường”: ≥ 0, mặc định 0"
+ },
+ {
+  "id": "TC_PL08_21",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Bộ lọc danh sách: Từ khóa, Tỉnh/TP, Loại, Hiển thị"
+ },
+ {
+  "id": "TC_PL08_22",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_PL08_23",
+  "sheet": "TC_danhmucdiadanh",
+  "name": "Danh mục địa danh – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL12_01",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – luồng chính: A. Tra cứu: mở “Quản trị nền tảng > Danh mục thư viện dùng chung”"
+ },
+ {
+  "id": "TC_PL12_02",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Thêm, sửa"
+ },
+ {
+  "id": "TC_PL12_03",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Thêm, sửa: D. Xóa: dòng đã có đầu tài liệu hoặc sách của bất kỳ Trường chính nào dùng tới"
+ },
+ {
+  "id": "TC_PL12_04",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Tài khoản không phải SUPER_ADMIN gọi thao tác ghi"
+ },
+ {
+  "id": "TC_PL12_05",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Gửi trực tiếp sửa dòng riêng của Trường chính"
+ },
+ {
+  "id": "TC_PL12_06",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_PL12_07",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Phân quyền: Chỉ SUPER_ADMIN; chỉ dòng chung. Không thấy, không sửa dòng riêng của Trường ch…"
+ },
+ {
+  "id": "TC_PL12_08",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Phân quyền: Mọi Trường chính thấy dòng chung ở S-CC-12 và các ô chọn, chỉ đọc."
+ },
+ {
+  "id": "TC_PL12_09",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL12_10",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Bộ lọc danh sách: Từ khóa, Trạng thái"
+ },
+ {
+  "id": "TC_PL12_11",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Tra cứu: Mở tab Nhà xuất bản"
+ },
+ {
+  "id": "TC_PL12_12",
+  "sheet": "TC_Danhmucthuvienchung",
+  "name": "Danh mục thư viện dùng chung – Trùng dòng riêng: Thêm mã QN"
+ },
+ {
+  "id": "TC_TC05_01",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Tra cứu: Số tài khoản đã dùng > số tối đa của kỳ hiện hành (DTSoft đã giảm giới hạn)"
+ },
+ {
+  "id": "TC_TC05_02",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Tạo"
+ },
+ {
+  "id": "TC_TC05_03",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Sửa"
+ },
+ {
+  "id": "TC_TC05_04",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Sửa: Tài khoản đang Vô hiệu"
+ },
+ {
+  "id": "TC_TC05_05",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Sửa: Đổi role TENANT_ADMIN"
+ },
+ {
+  "id": "TC_TC05_06",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Sửa: Đổi email của tài khoản Chờ kích hoạt"
+ },
+ {
+  "id": "TC_TC05_07",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Gửi email kích hoạt lỗi"
+ },
+ {
+  "id": "TC_TC05_08",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_TC05_09",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Hai người cùng sửa một tài khoản"
+ },
+ {
+  "id": "TC_TC05_10",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Đổi đơn vị, role: tài khoản nhận phạm vi, role mới từ yêu cầu tiếp theo, không phải đăng nhập…"
+ },
+ {
+  "id": "TC_TC05_11",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Tài khoản không phải TENANT_ADMIN, hoặc tài khoản đích thuộc Trường chính khác"
+ },
+ {
+  "id": "TC_TC05_12",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Phân quyền: Quản trị Trường chính: thấy và thao tác tài khoản Quản trị, Người dùng của Trườ…"
+ },
+ {
+  "id": "TC_TC05_13",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Phân quyền: Quản trị phân hiệu: chỉ thấy tài khoản thuộc phân hiệu mình; chỉ tạo, sửa tài k…"
+ },
+ {
+  "id": "TC_TC05_14",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Phân quyền: Không ai thấy tài khoản SUPER_ADMIN."
+ },
+ {
+  "id": "TC_TC05_15",
+  "sheet": "TC_nguoidung",
+  "name": "Tạo, sửa, tra cứu tài khoản – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC05_16",
+  "sheet": "TC_nguoidung",
+  "name": "Danh sách tài khoản – Bộ lọc danh sách: Từ khóa, Đơn vị, Role, Phân hệ, quyền, Trạng thái"
+ },
+ {
+  "id": "TC_TC05_17",
+  "sheet": "TC_nguoidung",
+  "name": "Danh sách tài khoản – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_TC05_18",
+  "sheet": "TC_nguoidung",
+  "name": "Danh sách tài khoản – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_TC05_19",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Bỏ trống trường bắt buộc “Họ tên”"
+ },
+ {
+  "id": "TC_TC05_20",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Biên độ dài “Họ tên”: 200 ký tự hợp lệ, 201 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC05_21",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Bỏ trống trường bắt buộc “Tên đăng nhập”"
+ },
+ {
+  "id": "TC_TC05_22",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Biên độ dài “Tên đăng nhập”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC05_23",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Trùng “Tên đăng nhập” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_TC05_24",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Bỏ trống trường bắt buộc “Email”"
+ },
+ {
+  "id": "TC_TC05_25",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Biên độ dài “Email”: 200 ký tự hợp lệ, 201 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC05_26",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Trùng “Email” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_TC05_27",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “Email”: đúng định dạng"
+ },
+ {
+  "id": "TC_TC05_28",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Biên độ dài “Điện thoại”: 30 ký tự hợp lệ, 31 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC05_29",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Biên độ dài “Chức vụ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC05_30",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_TC05_31",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “Đơn vị”: Trường chính và phân hiệu đang hoạt động (MSG-713)"
+ },
+ {
+  "id": "TC_TC05_32",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Bỏ trống trường bắt buộc “Role”"
+ },
+ {
+  "id": "TC_TC05_33",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “Role”: Người dùng / Quản trị (đơn vị Trường chính hiện “Quản trị Trường chín…"
+ },
+ {
+  "id": "TC_TC05_34",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “SGK miễn phí, Thư viện, Thiết bị”: Theo SYS-TC-06 (MSG-712); chỉ hiện khi role Người dùng"
+ },
+ {
+  "id": "TC_TC05_35",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “Quản lý danh mục dùng chung”: Chỉ hiện khi role Người dùng"
+ },
+ {
+  "id": "TC_TC05_36",
+  "sheet": "TC_nguoidung",
+  "name": "Thông tin tài khoản – Ràng buộc “Xem báo cáo”: Chỉ hiện khi role Người dùng"
+ },
+ {
+  "id": "TC_TC06_01",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – luồng chính"
+ },
+ {
+  "id": "TC_TC06_02",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Gửi yêu cầu cấp phân hệ không có trong thuê bao bằng cách sửa dữ liệu gửi lên"
+ },
+ {
+  "id": "TC_TC06_03",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Tài khoản không phải TENANT_ADMIN, hoặc tài khoản đích thuộc Trường chính khác"
+ },
+ {
+  "id": "TC_TC06_04",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Bỏ hết phân hệ của tài khoản USER: được phép; người dùng đăng nhập sẽ nhận MSG-616 (SYS-CN-02)."
+ },
+ {
+  "id": "TC_TC06_05",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Đổi role tài khoản sang Quản trị: các cờ phân hệ và cờ quản lý danh mục ghi về 0."
+ },
+ {
+  "id": "TC_TC06_06",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Gửi cờ phân hệ cho tài khoản TENANT_ADMIN"
+ },
+ {
+  "id": "TC_TC06_07",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Phân quyền: Quản trị Trường chính cho tài khoản USER của Trường chính mình và mọi phân hiệu…"
+ },
+ {
+  "id": "TC_TC06_08",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC06_09",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Trạng thái: Gửi yêu cầu cấp phân hệ"
+ },
+ {
+  "id": "TC_TC06_10",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Đồng thời: Người thứ hai lưu sau"
+ },
+ {
+  "id": "TC_TC06_11",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Phân quyền phía máy chủ: Gọi trực tiếp chức năng của phân hệ Thiết bị"
+ },
+ {
+  "id": "TC_TC06_12",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Không có quyền: Gọi chức năng gán phân hệ"
+ },
+ {
+  "id": "TC_TC06_13",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Luồng chính: Sửa thcsa.tv01, chọn thêm Thiết bị, Lưu"
+ },
+ {
+  "id": "TC_TC06_14",
+  "sheet": "TC_nguoidung",
+  "name": "Gán phân hệ và quyền quản lý danh mục cho tài khoản – Kiểm tra hợp lệ: Gửi trực tiếp TKQLSGK = 1 cho thcsa.tv01"
+ },
+ {
+  "id": "TC_TC03_01",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Xem danh sách"
+ },
+ {
+  "id": "TC_TC03_02",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Thêm"
+ },
+ {
+  "id": "TC_TC03_03",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Sửa"
+ },
+ {
+  "id": "TC_TC03_04",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Bấm “Hủy” khi đã nhập dữ liệu"
+ },
+ {
+  "id": "TC_TC03_05",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Số phân hiệu tối đa của kỳ hiện tại đã nhỏ hơn số đang dùng (DTSoft giảm giới hạn)"
+ },
+ {
+  "id": "TC_TC03_06",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Hai người cùng sửa một phân hiệu"
+ },
+ {
+  "id": "TC_TC03_07",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Tài khoản không phải TENANT_ADMIN của Trường chính"
+ },
+ {
+  "id": "TC_TC03_08",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Phân quyền: Chỉ Quản trị Trường chính; Quản trị phân hiệu không có menu “Phân hiệu” (BR-SYS…"
+ },
+ {
+  "id": "TC_TC03_09",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Phân quyền: USER không có menu “Phân hiệu”. Các phân hệ nghiệp vụ hiển thị danh sách đơn vị…"
+ },
+ {
+  "id": "TC_TC03_10",
+  "sheet": "TC_phanhieu",
+  "name": "Thêm, sửa phân hiệu – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC03_11",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Mã phân hiệu”"
+ },
+ {
+  "id": "TC_TC03_12",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Mã phân hiệu”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_13",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Trùng “Mã phân hiệu” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_TC03_14",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Tên phân hiệu”"
+ },
+ {
+  "id": "TC_TC03_15",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Tên phân hiệu”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_16",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Tên viết tắt”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_17",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Cấp học”"
+ },
+ {
+  "id": "TC_TC03_18",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Cấp học”: Cấp học đang sử dụng trong danh mục cấp học (BR-SYS-39)"
+ },
+ {
+  "id": "TC_TC03_19",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Loại trường”"
+ },
+ {
+  "id": "TC_TC03_20",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Loại trường”: Công lập / Tư thục / Dân lập"
+ },
+ {
+  "id": "TC_TC03_21",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Tỉnh/TP”"
+ },
+ {
+  "id": "TC_TC03_22",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Tỉnh/TP”: Từ DMDIADANH"
+ },
+ {
+  "id": "TC_TC03_23",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bỏ trống trường bắt buộc “Xã/Phường”"
+ },
+ {
+  "id": "TC_TC03_24",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Xã/Phường”: Lọc theo Tỉnh/TP"
+ },
+ {
+  "id": "TC_TC03_25",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Địa chỉ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_26",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Người phụ trách”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_27",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Chức vụ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_28",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Điện thoại”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_29",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Biên độ dài “Email”: 254 ký tự hợp lệ, 255 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC03_30",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Email”: đúng định dạng"
+ },
+ {
+  "id": "TC_TC03_31",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Khoảng cách tới Trường chính (km)”: ≥ 0 (MSG-503)"
+ },
+ {
+  "id": "TC_TC03_32",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Ràng buộc “Tự chủ”: Mặc định không chọn"
+ },
+ {
+  "id": "TC_TC03_33",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Bộ lọc danh sách: Từ khóa, Xã/Phường, Trạng thái, Tự chủ"
+ },
+ {
+  "id": "TC_TC03_34",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_TC03_35",
+  "sheet": "TC_phanhieu",
+  "name": "Phân hiệu – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_TC04_01",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Ngừng hoạt động"
+ },
+ {
+  "id": "TC_TC04_02",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Kích hoạt lại"
+ },
+ {
+  "id": "TC_TC04_03",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Xóa phân hiệu"
+ },
+ {
+  "id": "TC_TC04_04",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Xóa phân hiệu: Không còn dữ liệu"
+ },
+ {
+  "id": "TC_TC04_05",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Ngừng, xóa không cần kỳ hiện hành Đang hiệu lực (giảm phạm vi sử dụng luôn được phép)."
+ },
+ {
+  "id": "TC_TC04_06",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Tài khoản thuộc phân hiệu giữ nguyên trạng thái; muốn chặn đăng nhập thì khóa hoặc vô hiệu hóa…"
+ },
+ {
+  "id": "TC_TC04_07",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Tài khoản không phải TENANT_ADMIN, hoặc phân hiệu của Trường chính khác"
+ },
+ {
+  "id": "TC_TC04_08",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Phân quyền: Chỉ Quản trị Trường chính, phân hiệu của Trường chính mình. Ngừng phân hiệu thì…"
+ },
+ {
+  "id": "TC_TC04_09",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC04_10",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Xóa: Thêm phân hiệu mới mã THCS-A-PH4"
+ },
+ {
+  "id": "TC_TC04_11",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Xóa: Xóa THCS-A-PH5"
+ },
+ {
+  "id": "TC_TC04_12",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Luồng chính: Thêm tài khoản, chọn đơn vị"
+ },
+ {
+  "id": "TC_TC04_13",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Xóa: Mở S-SYS-06"
+ },
+ {
+  "id": "TC_TC04_14",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Luồng chính: thcsa.tv01 thao tác tiếp"
+ },
+ {
+  "id": "TC_TC04_15",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Giới hạn: Kích hoạt lại một phân hiệu ngừng"
+ },
+ {
+  "id": "TC_TC04_16",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Thuê bao: Kích hoạt lại THCS-A-PH3"
+ },
+ {
+  "id": "TC_TC04_17",
+  "sheet": "TC_phanhieu",
+  "name": "Ngừng, kích hoạt lại, xóa phân hiệu – Thuê bao: Ngừng THCS-A-PH2"
+ },
+ {
+  "id": "TC_TC11_01",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – luồng chính"
+ },
+ {
+  "id": "TC_TC11_02",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Phiên vừa hết hạn trước khi bấm"
+ },
+ {
+  "id": "TC_TC11_03",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Tài khoản không phải TENANT_ADMIN, hoặc phiên của Trường chính khác"
+ },
+ {
+  "id": "TC_TC11_04",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Phân quyền: Quản trị Trường chính: phiên của tài khoản thuộc Trường chính mình và mọi phân…"
+ },
+ {
+  "id": "TC_TC11_05",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC11_06",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Bộ lọc danh sách: Từ khóa, Đơn vị, Trạng thái, Từ ngày, đến ngày"
+ },
+ {
+  "id": "TC_TC11_07",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_TC11_08",
+  "sheet": "TC_phiendangnhap",
+  "name": "Phiên đăng nhập – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CN04_01",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – luồng chính"
+ },
+ {
+  "id": "TC_CN04_02",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – luồng chính: Mật khẩu hiện tại khớp PasswordHash; sai thì tính như đăng nhập sai (BR-SYS-24)…"
+ },
+ {
+  "id": "TC_CN04_03",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Nhập sai mật khẩu hiện tại 5 lần"
+ },
+ {
+  "id": "TC_CN04_04",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Phân quyền: Mọi role, chỉ tài khoản đang đăng nhập."
+ },
+ {
+  "id": "TC_CN04_05",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CN04_06",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Luồng chính: Hiện tại đúng, mới Moi@12345 hai lần"
+ },
+ {
+  "id": "TC_CN04_07",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Kiểm tra hợp lệ: Mới abc1234"
+ },
+ {
+  "id": "TC_CN04_08",
+  "sheet": "TC_doimatkhau",
+  "name": "Đổi mật khẩu – Biên: Mật khẩu hiện tại sai"
+ },
+ {
+  "id": "TC_CN05_01",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – luồng chính"
+ },
+ {
+  "id": "TC_CN05_02",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Bấm “Hủy” khi đã sửa"
+ },
+ {
+  "id": "TC_CN05_03",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Quản trị sửa tài khoản cùng lúc"
+ },
+ {
+  "id": "TC_CN05_04",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Tài khoản USER chưa có phân hệ có hiệu lực"
+ },
+ {
+  "id": "TC_CN05_05",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Phân quyền: Mọi role, chỉ tài khoản đang đăng nhập. Tài khoản SUPER_ADMIN không có Trường c…"
+ },
+ {
+  "id": "TC_CN05_06",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CN05_07",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Biên độ dài “Điện thoại”: 30 ký tự hợp lệ, 31 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CN05_08",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Biên độ dài “Chức vụ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CN05_09",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Ràng buộc “Ảnh đại diện”: JPG, PNG, ≤ 2 MB (MSG-617)"
+ },
+ {
+  "id": "TC_CN05_10",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Bỏ trống trường bắt buộc “Mật khẩu hiện tại”"
+ },
+ {
+  "id": "TC_CN05_11",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Ràng buộc “Mật khẩu hiện tại”: Khớp mật khẩu (MSG-613)"
+ },
+ {
+  "id": "TC_CN05_12",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Bỏ trống trường bắt buộc “Mật khẩu mới”"
+ },
+ {
+  "id": "TC_CN05_13",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Ràng buộc “Mật khẩu mới”: ≥ 8 ký tự (MSG-403); khác mật khẩu hiện tại (MSG-614)"
+ },
+ {
+  "id": "TC_CN05_14",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Bỏ trống trường bắt buộc “Nhập lại mật khẩu mới”"
+ },
+ {
+  "id": "TC_CN05_15",
+  "sheet": "TC_thongtincanhan",
+  "name": "Thông tin cá nhân – Ràng buộc “Nhập lại mật khẩu mới”: Khớp (MSG-404)"
+ },
+ {
+  "id": "TC_CC01_01",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – luồng chính"
+ },
+ {
+  "id": "TC_CC01_02",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – luồng chính: Đổi năm học"
+ },
+ {
+  "id": "TC_CC01_03",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – Đơn vị chưa có phòng, kho hoặc lớp: nhóm tương ứng hiện “Chưa khai báo” kiểu cảnh báo, không ẩ…"
+ },
+ {
+  "id": "TC_CC01_04",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – Phân hiệu ngừng hoạt động: hiện kèm nhãn “Ngừng hoạt động”; chỉ hiện khi chọn “Hiện mục ngừng…"
+ },
+ {
+  "id": "TC_CC01_05",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – Tài khoản không thuộc Trường chính (Quản trị nền tảng)"
+ },
+ {
+  "id": "TC_CC01_06",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – Phân quyền: Mọi tài khoản thuộc Trường chính. Tài khoản thuộc Trường chính thấy cây đủ Trườ…"
+ },
+ {
+  "id": "TC_CC01_07",
+  "sheet": "TC_sodococau",
+  "name": "Xem sơ đồ cơ cấu trường học – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC01_08",
+  "sheet": "TC_sodococau",
+  "name": "Sơ đồ cơ cấu – Bộ lọc danh sách: Năm học, Hiện mục ngừng sử dụng"
+ },
+ {
+  "id": "TC_CC01_09",
+  "sheet": "TC_sodococau",
+  "name": "Sơ đồ cơ cấu – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_CC01_10",
+  "sheet": "TC_sodococau",
+  "name": "Sơ đồ cơ cấu – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC02_01",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Thêm phòng"
+ },
+ {
+  "id": "TC_CC02_02",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Sửa phòng"
+ },
+ {
+  "id": "TC_CC02_03",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Ngừng sử dụng phòng: Còn ít nhất 1"
+ },
+ {
+  "id": "TC_CC02_04",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Ngừng sử dụng phòng: Không còn"
+ },
+ {
+  "id": "TC_CC02_05",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Sử dụng lại phòng"
+ },
+ {
+  "id": "TC_CC02_06",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Nhập phòng từ Excel"
+ },
+ {
+  "id": "TC_CC02_07",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Tài khoản chỉ xem gọi thêm, sửa, ngừng, nhập (kể cả gửi yêu cầu trực tiếp)"
+ },
+ {
+  "id": "TC_CC02_08",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – USER có cờ ghi cho đơn vị khác đơn vị của mình"
+ },
+ {
+  "id": "TC_CC02_09",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Kỳ hiện hành không Đang hiệu lực"
+ },
+ {
+  "id": "TC_CC02_10",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_CC02_11",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Phân quyền: Xem: mọi tài khoản thuộc Trường chính, theo BR-CC-01."
+ },
+ {
+  "id": "TC_CC02_12",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Phân quyền: Thêm, sửa, ngừng, sử dụng lại, nhập Excel: TENANT_ADMIN cho Trường chính và mọi…"
+ },
+ {
+  "id": "TC_CC02_13",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý phòng và khu nhà – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC02_14",
+  "sheet": "TC_cosovatchat",
+  "name": "Khu nhà / Phòng / Kho / Thư viện – Bộ lọc danh sách: Từ khóa, Đơn vị, Khu nhà, Loại phòng, Trạng thái, Loại"
+ },
+ {
+  "id": "TC_CC02_15",
+  "sheet": "TC_cosovatchat",
+  "name": "Khu nhà / Phòng / Kho / Thư viện – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_CC02_16",
+  "sheet": "TC_cosovatchat",
+  "name": "Khu nhà / Phòng / Kho / Thư viện – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC02_17",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_CC02_18",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Ràng buộc “Đơn vị”: Đơn vị tài khoản ghi được (BR-CC-02), đang hoạt động (MSG-1009)"
+ },
+ {
+  "id": "TC_CC02_19",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Bỏ trống trường bắt buộc “Mã phòng”"
+ },
+ {
+  "id": "TC_CC02_20",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Biên độ dài “Mã phòng”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC02_21",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Trùng “Mã phòng” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC02_22",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Bỏ trống trường bắt buộc “Tên phòng”"
+ },
+ {
+  "id": "TC_CC02_23",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Biên độ dài “Tên phòng”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC02_24",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Biên độ dài “Khu nhà”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC02_25",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Ràng buộc “Khu nhà”: gợi ý các giá trị KHUVUC đã có của đơn vị"
+ },
+ {
+  "id": "TC_CC02_26",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Bỏ trống trường bắt buộc “Loại phòng”"
+ },
+ {
+  "id": "TC_CC02_27",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Ràng buộc “Loại phòng”: Loại phòng đang sử dụng của Trường chính (BR-CC-12)"
+ },
+ {
+  "id": "TC_CC02_28",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Biên độ dài “Tầng”: 20 ký tự hợp lệ, 21 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC02_29",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Ràng buộc “Sức chứa”: > 0 (MSG-1028)"
+ },
+ {
+  "id": "TC_CC02_30",
+  "sheet": "TC_cosovatchat",
+  "name": "Thêm, sửa, xem phòng – Ràng buộc “Người phụ trách”: Cán bộ Đang làm việc của đơn vị đã chọn"
+ },
+ {
+  "id": "TC_CC03_01",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Thêm kho"
+ },
+ {
+  "id": "TC_CC03_02",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Sửa kho"
+ },
+ {
+  "id": "TC_CC03_03",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Sửa kho: Đổi Loại khi kho còn tài nguyên đang lưu"
+ },
+ {
+  "id": "TC_CC03_04",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Ngừng sử dụng kho: Còn ít nhất 1"
+ },
+ {
+  "id": "TC_CC03_05",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Ngừng sử dụng kho: Không còn"
+ },
+ {
+  "id": "TC_CC03_06",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Sử dụng lại kho"
+ },
+ {
+  "id": "TC_CC03_07",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Nhập kho từ Excel"
+ },
+ {
+  "id": "TC_CC03_08",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Phân quyền: Như APP-CC-02."
+ },
+ {
+  "id": "TC_CC03_09",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC03_10",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Thư viện: Chọn Loại = Thư viện"
+ },
+ {
+  "id": "TC_CC03_11",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Chỉ xem: Mở tab Kho, thư viện"
+ },
+ {
+  "id": "TC_CC03_12",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Nhập Excel: Chọn tệp"
+ },
+ {
+  "id": "TC_CC03_13",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Nhập Excel: Chọn tệp"
+ },
+ {
+  "id": "TC_CC03_14",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Nhập Excel: Xem trước"
+ },
+ {
+  "id": "TC_CC03_15",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Ngừng sử dụng: Ngừng sử dụng KSGK"
+ },
+ {
+  "id": "TC_CC03_16",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Chỉ xem: Mở S-CC-04 của TV1"
+ },
+ {
+  "id": "TC_CC03_17",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Nhập Excel: Ghi dữ liệu"
+ },
+ {
+  "id": "TC_CC03_18",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Thẻ thống kê: ph1.tv mở S-CC-02"
+ },
+ {
+  "id": "TC_CC03_19",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Trùng mã: Thêm kho mã ksgk"
+ },
+ {
+  "id": "TC_CC03_20",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý kho và thư viện – Đổi loại: Đổi KSGK sang Dùng chung"
+ },
+ {
+  "id": "TC_CC04_01",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý vị trí lưu trữ trong kho, thư viện – Thêm vị trí"
+ },
+ {
+  "id": "TC_CC04_02",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý vị trí lưu trữ trong kho, thư viện – Như APP-CC-02."
+ },
+ {
+  "id": "TC_CC04_03",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý vị trí lưu trữ trong kho, thư viện – Kho Ngừng sử dụng: gọi thêm vị trí, nhập Excel, sử dụng lại vị trí"
+ },
+ {
+  "id": "TC_CC04_04",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý vị trí lưu trữ trong kho, thư viện – Phân quyền: Như APP-CC-02; đơn vị được tính theo đơn vị của kho."
+ },
+ {
+  "id": "TC_CC04_05",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý vị trí lưu trữ trong kho, thư viện – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC04_06",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_CC04_07",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Ràng buộc “Đơn vị”: Như S-CC-03"
+ },
+ {
+  "id": "TC_CC04_08",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Bỏ trống trường bắt buộc “Mã kho”"
+ },
+ {
+  "id": "TC_CC04_09",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Biên độ dài “Mã kho”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC04_10",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Trùng “Mã kho” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC04_11",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Bỏ trống trường bắt buộc “Tên kho”"
+ },
+ {
+  "id": "TC_CC04_12",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Biên độ dài “Tên kho”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC04_13",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Bỏ trống trường bắt buộc “Loại”"
+ },
+ {
+  "id": "TC_CC04_14",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Ràng buộc “Loại”: SGK / Thư viện / Thiết bị / Dùng chung; không đổi khi kho còn tài ngu…"
+ },
+ {
+  "id": "TC_CC04_15",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Ràng buộc “Mở cho độc giả vãng lai”: Chỉ hiện khi Loại = Thư viện"
+ },
+ {
+  "id": "TC_CC04_16",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Biên độ dài “Ghi chú”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC04_17",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Bỏ trống trường bắt buộc “Ký hiệu vị trí”"
+ },
+ {
+  "id": "TC_CC04_18",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Biên độ dài “Ký hiệu vị trí”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC04_19",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Trùng “Ký hiệu vị trí” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC04_20",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Biên độ dài “Mô tả”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC04_21",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Ràng buộc “Phân loại”: Kệ / Tủ / Ngăn / Khác"
+ },
+ {
+  "id": "TC_CC04_22",
+  "sheet": "TC_cosovatchat",
+  "name": "Kho, thư viện và vị trí lưu trữ – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC09_01",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Thêm, sửa"
+ },
+ {
+  "id": "TC_CC09_02",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Ngừng sử dụng, sử dụng lại"
+ },
+ {
+  "id": "TC_CC09_03",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Ngừng sử dụng, sử dụng lại: Ngừng: còn phòng HTDMPH = 1 thuộc loại"
+ },
+ {
+  "id": "TC_CC09_04",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Tài khoản không phải TENANT_ADMIN gọi thao tác ghi"
+ },
+ {
+  "id": "TC_CC09_05",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_CC09_06",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Phân quyền: Xem: mọi tài khoản thuộc Trường chính."
+ },
+ {
+  "id": "TC_CC09_07",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Phân quyền: Thêm, sửa, ngừng, sử dụng lại: chỉ TENANT_ADMIN; áp cho Trường chính và mọi phâ…"
+ },
+ {
+  "id": "TC_CC09_08",
+  "sheet": "TC_cosovatchat",
+  "name": "Quản lý loại phòng – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC09_09",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Bỏ trống trường bắt buộc “Mã”"
+ },
+ {
+  "id": "TC_CC09_10",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Biên độ dài “Mã”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC09_11",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Trùng “Mã” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC09_12",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Bỏ trống trường bắt buộc “Tên loại phòng”"
+ },
+ {
+  "id": "TC_CC09_13",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Biên độ dài “Tên loại phòng”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC09_14",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Bỏ trống trường bắt buộc “Thứ tự”"
+ },
+ {
+  "id": "TC_CC09_15",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Ràng buộc “Thứ tự”: ≥ 0"
+ },
+ {
+  "id": "TC_CC09_16",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Bộ lọc danh sách: Hiện mục ngừng sử dụng"
+ },
+ {
+  "id": "TC_CC09_17",
+  "sheet": "TC_cosovatchat",
+  "name": "Loại phòng – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC05_01",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Thêm khối, lớp"
+ },
+ {
+  "id": "TC_CC05_02",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Ngừng sử dụng"
+ },
+ {
+  "id": "TC_CC05_03",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Ngừng sử dụng: Lớp: còn học sinh Đang học ở năm học hiện tại hoặc kế tiếp"
+ },
+ {
+  "id": "TC_CC05_04",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Ngừng sử dụng: Không còn"
+ },
+ {
+  "id": "TC_CC05_05",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Phân quyền: Như APP-CC-02. Khối thuộc một đơn vị (DMKO_NHATRUONG); lớp thuộc đơn vị của khố…"
+ },
+ {
+  "id": "TC_CC05_06",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý khối, lớp – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC05_07",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Khối — Mã khối”"
+ },
+ {
+  "id": "TC_CC05_08",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Biên độ dài “Khối — Mã khối”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC05_09",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Trùng “Khối — Mã khối” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC05_10",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Khối — Tên khối”"
+ },
+ {
+  "id": "TC_CC05_11",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Biên độ dài “Khối — Tên khối”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC05_12",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Trùng “Khối — Khối lớp chuẩn” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC05_13",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Ràng buộc “Khối — Khối lớp chuẩn”: 1 → 12, theo cấp học của Trường chính"
+ },
+ {
+  "id": "TC_CC05_14",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Khối — Thứ tự”"
+ },
+ {
+  "id": "TC_CC05_15",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Ràng buộc “Khối — Thứ tự”: ≥ 0"
+ },
+ {
+  "id": "TC_CC05_16",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Lớp — Ký hiệu lớp”"
+ },
+ {
+  "id": "TC_CC05_17",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Biên độ dài “Lớp — Ký hiệu lớp”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC05_18",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Trùng “Lớp — Ký hiệu lớp” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC05_19",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Lớp — Tên lớp”"
+ },
+ {
+  "id": "TC_CC05_20",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Biên độ dài “Lớp — Tên lớp”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC05_21",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bỏ trống trường bắt buộc “Lớp — Thứ tự”"
+ },
+ {
+  "id": "TC_CC05_22",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Ràng buộc “Lớp — Thứ tự”: ≥ 0"
+ },
+ {
+  "id": "TC_CC05_23",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Bộ lọc danh sách: Đơn vị, Năm học, Hiện mục ngừng sử dụng"
+ },
+ {
+  "id": "TC_CC05_24",
+  "sheet": "TC_hocsinh",
+  "name": "Khối, lớp – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC06_01",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Thêm học sinh"
+ },
+ {
+  "id": "TC_CC06_02",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Thêm học sinh: Đã có hồ sơ năm học đang chọn"
+ },
+ {
+  "id": "TC_CC06_03",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Thêm học sinh: Chưa có"
+ },
+ {
+  "id": "TC_CC06_04",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Sửa học sinh"
+ },
+ {
+  "id": "TC_CC06_05",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Đổi hiện trạng"
+ },
+ {
+  "id": "TC_CC06_06",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Đổi hiện trạng: Đổi khỏi Đang học khi học sinh còn tài liệu thư viện chưa trả hoặc phạt chưa thu"
+ },
+ {
+  "id": "TC_CC06_07",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Nhập học sinh từ Excel"
+ },
+ {
+  "id": "TC_CC06_08",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Như APP-CC-02."
+ },
+ {
+  "id": "TC_CC06_09",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Ghi cho năm học đã qua hoặc sau năm học kế tiếp"
+ },
+ {
+  "id": "TC_CC06_10",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Phân quyền: Như APP-CC-02. Học sinh thuộc đơn vị của lớp (BR-CC-07). Ghi chỉ cho năm học hi…"
+ },
+ {
+  "id": "TC_CC06_11",
+  "sheet": "TC_hocsinh",
+  "name": "Quản lý học sinh theo năm học – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC06_12",
+  "sheet": "TC_hocsinh",
+  "name": "Danh sách học sinh – Bộ lọc danh sách: Từ khóa, Năm học, Đơn vị, Khối, Lớp, Hiện trạng"
+ },
+ {
+  "id": "TC_CC06_13",
+  "sheet": "TC_hocsinh",
+  "name": "Danh sách học sinh – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_CC06_14",
+  "sheet": "TC_hocsinh",
+  "name": "Danh sách học sinh – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC06_15",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Mã học sinh”"
+ },
+ {
+  "id": "TC_CC06_16",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Mã học sinh”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC06_17",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Trùng “Mã học sinh” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC06_18",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Họ đệm”"
+ },
+ {
+  "id": "TC_CC06_19",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Họ đệm”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC06_20",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Tên”"
+ },
+ {
+  "id": "TC_CC06_21",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Tên”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC06_22",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Giới tính”"
+ },
+ {
+  "id": "TC_CC06_23",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Giới tính”: Nam / Nữ"
+ },
+ {
+  "id": "TC_CC06_24",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Ngày sinh”"
+ },
+ {
+  "id": "TC_CC06_25",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Ngày sinh”: Không sau hôm nay (MSG-1015)"
+ },
+ {
+  "id": "TC_CC06_26",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Mã định danh cá nhân”: 12 chữ số"
+ },
+ {
+  "id": "TC_CC06_27",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Năm học”"
+ },
+ {
+  "id": "TC_CC06_28",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Năm học”: Năm học hiện tại hoặc kế tiếp (BR-CC-09)"
+ },
+ {
+  "id": "TC_CC06_29",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_CC06_30",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Đơn vị”: Đơn vị tài khoản ghi được, đang hoạt động (MSG-1009)"
+ },
+ {
+  "id": "TC_CC06_31",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Bỏ trống trường bắt buộc “Lớp”"
+ },
+ {
+  "id": "TC_CC06_32",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Lớp”: Lớp Đang sử dụng của đơn vị đã chọn (MSG-1019)"
+ },
+ {
+  "id": "TC_CC06_33",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Số thứ tự trong lớp”: ≥ 1"
+ },
+ {
+  "id": "TC_CC06_34",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Hiện trạng”: Thêm mới: Đang học"
+ },
+ {
+  "id": "TC_CC06_35",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Người liên hệ 1 — Quan hệ”: Cha / Mẹ / Người giám hộ"
+ },
+ {
+  "id": "TC_CC06_36",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Người liên hệ 1 — Họ tên”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC06_37",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Người liên hệ 1 — Số điện thoại”: 10 chữ số, bắt đầu bằng 0 (MSG-1016)"
+ },
+ {
+  "id": "TC_CC06_38",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Ràng buộc “Người liên hệ 2 — Quan hệ, Họ tên, Số điện thoại”: Quan hệ khác người liên hệ 1 (MSG-1025)"
+ },
+ {
+  "id": "TC_CC06_39",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Địa chỉ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC06_40",
+  "sheet": "TC_hocsinh",
+  "name": "Thêm, sửa, xem học sinh – Biên độ dài “Ghi chú”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC07_01",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Thêm cán bộ"
+ },
+ {
+  "id": "TC_CC07_02",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Thêm cán bộ: S-CC-08 bấm “Thêm cán bộ”"
+ },
+ {
+  "id": "TC_CC07_03",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Ngừng hiển thị, hiển thị lại"
+ },
+ {
+  "id": "TC_CC07_04",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Như APP-CC-02."
+ },
+ {
+  "id": "TC_CC07_05",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – USER đổi đơn vị của cán bộ"
+ },
+ {
+  "id": "TC_CC07_06",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Phân quyền: Như APP-CC-02. Đổi đơn vị của cán bộ: chỉ TENANT_ADMIN (tài khoản USER chỉ ghi…"
+ },
+ {
+  "id": "TC_CC07_07",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý cán bộ – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC07_08",
+  "sheet": "TC_canbogiaovien",
+  "name": "Danh sách cán bộ – Bộ lọc danh sách: Từ khóa, Đơn vị, Phân loại, Tổ chuyên môn, Trạng thái"
+ },
+ {
+  "id": "TC_CC07_09",
+  "sheet": "TC_canbogiaovien",
+  "name": "Danh sách cán bộ – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_CC07_10",
+  "sheet": "TC_canbogiaovien",
+  "name": "Danh sách cán bộ – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC07_11",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_CC07_12",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Đơn vị”: Đơn vị tài khoản ghi được, đang hoạt động (MSG-1009)"
+ },
+ {
+  "id": "TC_CC07_13",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Bỏ trống trường bắt buộc “Mã cán bộ”"
+ },
+ {
+  "id": "TC_CC07_14",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Biên độ dài “Mã cán bộ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC07_15",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Trùng “Mã cán bộ” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC07_16",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Bỏ trống trường bắt buộc “Họ và tên”"
+ },
+ {
+  "id": "TC_CC07_17",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Biên độ dài “Họ và tên”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC07_18",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Giới tính”: Nam / Nữ"
+ },
+ {
+  "id": "TC_CC07_19",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Ngày sinh”: Không sau hôm nay (MSG-1015)"
+ },
+ {
+  "id": "TC_CC07_20",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Số điện thoại”: 10 chữ số, bắt đầu bằng 0 (MSG-1016)"
+ },
+ {
+  "id": "TC_CC07_21",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Biên độ dài “Email”: 254 ký tự hợp lệ, 255 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC07_22",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Email”: Định dạng email (MSG-004)"
+ },
+ {
+  "id": "TC_CC07_23",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Bỏ trống trường bắt buộc “Phân loại”"
+ },
+ {
+  "id": "TC_CC07_24",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Phân loại”: Giáo viên / Nhân viên / Cán bộ quản lý"
+ },
+ {
+  "id": "TC_CC07_25",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Biên độ dài “Chức vụ”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC07_26",
+  "sheet": "TC_canbogiaovien",
+  "name": "Thêm, sửa, xem cán bộ – Ràng buộc “Tổ chuyên môn”: Tổ của đơn vị đã chọn"
+ },
+ {
+  "id": "TC_CC08_01",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý tổ chuyên môn – luồng chính"
+ },
+ {
+  "id": "TC_CC08_02",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý tổ chuyên môn – Phân quyền: Như APP-CC-02."
+ },
+ {
+  "id": "TC_CC08_03",
+  "sheet": "TC_canbogiaovien",
+  "name": "Quản lý tổ chuyên môn – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC08_04",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_CC08_05",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Ràng buộc “Đơn vị”: Như S-CC-09"
+ },
+ {
+  "id": "TC_CC08_06",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Bỏ trống trường bắt buộc “Mã tổ”"
+ },
+ {
+  "id": "TC_CC08_07",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Biên độ dài “Mã tổ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC08_08",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Trùng “Mã tổ” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC08_09",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Bỏ trống trường bắt buộc “Tên tổ”"
+ },
+ {
+  "id": "TC_CC08_10",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Biên độ dài “Tên tổ”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC08_11",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Bộ lọc danh sách: Đơn vị"
+ },
+ {
+  "id": "TC_CC08_12",
+  "sheet": "TC_canbogiaovien",
+  "name": "Tổ chuyên môn – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_PL11_01",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – luồng chính: A. Tra cứu: mở menu “Quản trị nền tảng > Danh mục nguồn thiết bị”"
+ },
+ {
+  "id": "TC_PL11_02",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Thêm"
+ },
+ {
+  "id": "TC_PL11_03",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Thêm: C. Sửa: bấm “Sửa”"
+ },
+ {
+  "id": "TC_PL11_04",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Thêm: D. Xóa: bấm “Xóa”"
+ },
+ {
+  "id": "TC_PL11_05",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Tài khoản không phải SUPER_ADMIN gọi thêm, sửa, xóa"
+ },
+ {
+  "id": "TC_PL11_06",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_PL11_07",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Phân quyền: Thêm, sửa, xóa: chỉ SUPER_ADMIN."
+ },
+ {
+  "id": "TC_PL11_08",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Phân quyền: Mọi tài khoản có phân hệ Thiết bị dùng danh mục ở ô “Nguồn” khi ghi tăng (TB-02…"
+ },
+ {
+  "id": "TC_PL11_09",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_PL11_10",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Bỏ trống trường bắt buộc “Tên nguồn”"
+ },
+ {
+  "id": "TC_PL11_11",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Biên độ dài “Tên nguồn”: 255 ký tự hợp lệ, 256 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_PL11_12",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Trùng “Tên nguồn” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_PL11_13",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Bộ lọc danh sách: Từ khóa"
+ },
+ {
+  "id": "TC_PL11_14",
+  "sheet": "TC_danhmucnguon",
+  "name": "Danh mục nguồn thiết bị – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_CC10_01",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Tra cứu"
+ },
+ {
+  "id": "TC_CC10_02",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Thêm, sửa dòng riêng"
+ },
+ {
+  "id": "TC_CC10_03",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Ngừng sử dụng, sử dụng lại dòng riêng: “Sử dụng lại”"
+ },
+ {
+  "id": "TC_CC10_04",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Xóa dòng riêng"
+ },
+ {
+  "id": "TC_CC10_05",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Sửa, ngừng, xóa dòng chung (gửi trực tiếp)"
+ },
+ {
+  "id": "TC_CC10_06",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Sửa, ngừng, xóa dòng riêng của Trường chính khác"
+ },
+ {
+  "id": "TC_CC10_07",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Tài khoản không có phân hệ Thư viện gọi thao tác ghi"
+ },
+ {
+  "id": "TC_CC10_08",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Kỳ thuê bao không có phân hệ Thư viện"
+ },
+ {
+  "id": "TC_CC10_09",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_CC10_10",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Phân quyền: Thêm, sửa, ngừng, sử dụng lại, xóa dòng riêng: Quản trị Trường chính, Quản trị…"
+ },
+ {
+  "id": "TC_CC10_11",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Phân quyền: Dòng chung: mọi tài khoản trên chỉ xem."
+ },
+ {
+  "id": "TC_CC10_12",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Phân quyền: Tài khoản không có phân hệ Thư viện không có menu này; vẫn chọn được nhà xuất b…"
+ },
+ {
+  "id": "TC_CC10_13",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Quản lý danh mục thư viện – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_CC10_14",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Ký hiệu loại sổ”"
+ },
+ {
+  "id": "TC_CC10_15",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Trùng “Ký hiệu loại sổ” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC10_16",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Ràng buộc “Ký hiệu loại sổ”: 1–5 chữ in hoa; không đổi khi đã có bản sao (MSG-1245)"
+ },
+ {
+  "id": "TC_CC10_17",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Tên loại sổ”"
+ },
+ {
+  "id": "TC_CC10_18",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Tên loại sổ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_19",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Số đã cấp”"
+ },
+ {
+  "id": "TC_CC10_20",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Ràng buộc “Số đã cấp”: ≥ số hiện tại, chỉ được tăng"
+ },
+ {
+  "id": "TC_CC10_21",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Ký hiệu phân loại”"
+ },
+ {
+  "id": "TC_CC10_22",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Ký hiệu phân loại”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_23",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Trùng “Ký hiệu phân loại” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC10_24",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Lớp cơ bản”"
+ },
+ {
+  "id": "TC_CC10_25",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Lớp cơ bản”: 500 ký tự hợp lệ, 501 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_26",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Nhóm”: 500 ký tự hợp lệ, 501 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_27",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Chi tiết”: 1000 ký tự hợp lệ, 1001 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_28",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Mã nhà xuất bản”"
+ },
+ {
+  "id": "TC_CC10_29",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Mã nhà xuất bản”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_30",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Trùng “Mã nhà xuất bản” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC10_31",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Tên nhà xuất bản”"
+ },
+ {
+  "id": "TC_CC10_32",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Tên nhà xuất bản”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_33",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Nơi xuất bản”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_34",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Mã tác giả”"
+ },
+ {
+  "id": "TC_CC10_35",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Mã tác giả”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_36",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Trùng “Mã tác giả” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_CC10_37",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bỏ trống trường bắt buộc “Tên tác giả”"
+ },
+ {
+  "id": "TC_CC10_38",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Tên tác giả”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_39",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Biên độ dài “Quê quán”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_CC10_40",
+  "sheet": "TC_danhmucthuviencs",
+  "name": "Danh mục thư viện – Bộ lọc danh sách: Từ khóa, Nguồn, Trạng thái"
+ },
+ {
+  "id": "TC_TC16_01",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – luồng chính"
+ },
+ {
+  "id": "TC_TC16_02",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – USER không có phân hệ Thiết bị (ví dụ chỉ có phân hệ Thư viện) thêm nhà cung cấp"
+ },
+ {
+  "id": "TC_TC16_03",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – Bấm Hủy khi đã nhập"
+ },
+ {
+  "id": "TC_TC16_04",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – Phân quyền: Danh sách thuộc Trường chính, các phân hiệu dùng chung (QD-CC-01)."
+ },
+ {
+  "id": "TC_TC16_05",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – Phân quyền: Quản trị Trường chính, Quản trị phân hiệu (BR-SYS-42); USER có phân hệ Thiết bị…"
+ },
+ {
+  "id": "TC_TC16_06",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Quản lý nhà cung cấp, nhà sản xuất – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC16_07",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Bỏ trống trường bắt buộc “Mã”"
+ },
+ {
+  "id": "TC_TC16_08",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Mã”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_09",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Trùng “Mã” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_TC16_10",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Bỏ trống trường bắt buộc “Tên”"
+ },
+ {
+  "id": "TC_TC16_11",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Tên”: 255 ký tự hợp lệ, 256 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_12",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Địa chỉ”: 255 ký tự hợp lệ, 256 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_13",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Điện thoại”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_14",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Ràng buộc “Email”: Định dạng email (MSG-004)"
+ },
+ {
+  "id": "TC_TC16_15",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Quốc gia”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_16",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Người đại diện, Chức vụ”: 255 ký tự hợp lệ, 256 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_17",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Biên độ dài “Ghi chú”: 255 ký tự hợp lệ, 256 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC16_18",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Bộ lọc danh sách: Từ khóa"
+ },
+ {
+  "id": "TC_TC16_19",
+  "sheet": "TC_ncc_nsxtb",
+  "name": "Nhà cung cấp, nhà sản xuất – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_TV01_01",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Thêm đầu tài liệu"
+ },
+ {
+  "id": "TC_TV01_02",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Sửa đầu tài liệu"
+ },
+ {
+  "id": "TC_TV01_03",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Ngừng theo dõi, theo dõi lại"
+ },
+ {
+  "id": "TC_TV01_04",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Tài khoản không có phân hệ Thư viện, hoặc ghi cho đơn vị khác"
+ },
+ {
+  "id": "TC_TV01_05",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Kỳ thuê bao không có phân hệ Thư viện"
+ },
+ {
+  "id": "TC_TV01_06",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Bấm “Hủy” khi đã nhập"
+ },
+ {
+  "id": "TC_TV01_07",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Phân quyền: Xem: mọi tài khoản dùng được phân hệ Thư viện xem toàn bộ danh mục đầu tài liệu…"
+ },
+ {
+  "id": "TC_TV01_08",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Phân quyền: Thêm, sửa, ngừng theo dõi, nhập Excel: TENANT_ADMIN; USER có phân hệ Thư viện ở…"
+ },
+ {
+  "id": "TC_TV01_09",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Quản lý danh mục đầu tài liệu – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TV01_10",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Ràng buộc “Danh mục chung”: DMTL"
+ },
+ {
+  "id": "TC_TV01_11",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Mã đầu tài liệu”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_12",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Trùng “Mã đầu tài liệu” (không phân biệt hoa thường)"
+ },
+ {
+  "id": "TC_TV01_13",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Bỏ trống trường bắt buộc “Nhan đề”"
+ },
+ {
+  "id": "TC_TV01_14",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Nhan đề”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_15",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Tác giả”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_16",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Mã tác giả”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_17",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Dịch giả”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_18",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Ràng buộc “Nhà xuất bản”: Dòng chung và dòng riêng đang sử dụng (CC-05)"
+ },
+ {
+  "id": "TC_TV01_19",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Nơi xuất bản”: 150 ký tự hợp lệ, 151 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_20",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Ràng buộc “Năm xuất bản”: 1900 → năm nay + 1"
+ },
+ {
+  "id": "TC_TV01_21",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Lần xuất bản”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_22",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Số trang, Khổ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_23",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Ngôn ngữ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_24",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Chủ đề”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_25",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Bỏ trống trường bắt buộc “Phân loại”"
+ },
+ {
+  "id": "TC_TV01_26",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Ràng buộc “Phân loại”: Khung phân loại DMPLTL đang sử dụng: dòng chung và dòng riêng của Trư…"
+ },
+ {
+  "id": "TC_TV01_27",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Ký hiệu xếp giá”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_28",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Ràng buộc “Giá bìa”: ≥ 0"
+ },
+ {
+  "id": "TC_TV01_29",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Bỏ trống trường bắt buộc “Đơn vị tính”"
+ },
+ {
+  "id": "TC_TV01_30",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Biên độ dài “Đơn vị tính”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TV01_31",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Bộ lọc danh sách: Từ khóa, Phân loại, Nhà xuất bản, Thư viện, Trạng thái"
+ },
+ {
+  "id": "TC_TV01_32",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Thẻ thống kê đếm đúng, không phụ thuộc bộ lọc"
+ },
+ {
+  "id": "TC_TV01_33",
+  "sheet": "TV-01_TV01_Quan_ly_danh_muc",
+  "name": "Danh mục tài liệu – Danh sách hiển thị đủ cột, đúng nguồn"
+ },
+ {
+  "id": "TC_TC02_01",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – luồng chính: Tab “Thiết lập chứng từ”: chọn đơn vị (Trường chính hoặc một phân hiệu)"
+ },
+ {
+  "id": "TC_TC02_02",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Bấm “Hủy” khi đã sửa"
+ },
+ {
+  "id": "TC_TC02_03",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Bấm “Khởi tạo” khi đơn vị đã có dòng (gửi trực tiếp)"
+ },
+ {
+  "id": "TC_TC02_04",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Quản trị phân hiệu sửa tab Thông tin hoặc thiết lập chứng từ của đơn vị khác; USER sửa tab Thô…"
+ },
+ {
+  "id": "TC_TC02_05",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Phân quyền: Tab “Thông tin”: chỉ Quản trị Trường chính."
+ },
+ {
+  "id": "TC_TC02_06",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Phân quyền: Tab “Thiết lập chứng từ” (thiết lập số liệu hệ thống, TLDLHT): Quản trị Trường…"
+ },
+ {
+  "id": "TC_TC02_07",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Phân quyền: Nút “Khởi tạo”: chỉ Quản trị Trường chính (mọi đơn vị) và Quản trị phân hiệu (p…"
+ },
+ {
+  "id": "TC_TC02_08",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Cập nhật thông tin Trường chính – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC02_09",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Tên viết tắt”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_10",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Địa chỉ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_11",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Người đứng đầu”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_12",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Chức vụ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_13",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Điện thoại”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_14",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Bỏ trống trường bắt buộc “Email”"
+ },
+ {
+  "id": "TC_TC02_15",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Email”: 254 ký tự hợp lệ, 255 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_16",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Ràng buộc “Email”: đúng định dạng"
+ },
+ {
+  "id": "TC_TC02_17",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Bỏ trống trường bắt buộc “Đơn vị”"
+ },
+ {
+  "id": "TC_TC02_18",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Ràng buộc “Đơn vị”: Trường chính và các phân hiệu; chỉ Quản trị Trường chính đổi được, tà…"
+ },
+ {
+  "id": "TC_TC02_19",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Mã số thuế”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_20",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Mã số cơ quan”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_21",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Điện thoại cơ quan”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_22",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Địa chỉ trên chứng từ”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_23",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Cơ quan cấp trên”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_24",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Tên cơ quan viết gọn”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_25",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Bộ phận”: 250 ký tự hợp lệ, 251 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_26",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Thủ trưởng đơn vị”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_27",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Chức vụ người ký”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_28",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Thủ quỹ”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_29",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Phụ trách kế toán”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_30",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Người lập biểu”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_31",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Cán bộ thiết bị”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_32",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Cán bộ thư viện”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_33",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Địa danh ghi trên chứng từ”: 100 ký tự hợp lệ, 101 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_34",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Dạng hiển thị số”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC02_35",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Ràng buộc “Cỡ chữ”: ≥ 9"
+ },
+ {
+  "id": "TC_TC02_36",
+  "sheet": "QT-04_TC02_Cap_nhat_thong_tin",
+  "name": "Thông tin Trường chính (Quản trị Trường chính) – Biên độ dài “Đơn vị tiền tệ”: 50 ký tự hợp lệ, 51 ký tự bị từ chối"
+ },
+ {
+  "id": "TC_TC14_01",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Cấu hình mã định danh, tem QR – luồng chính"
+ },
+ {
+  "id": "TC_TC14_02",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Cấu hình mã định danh, tem QR – Không phải TENANT_ADMIN"
+ },
+ {
+  "id": "TC_TC14_03",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Cấu hình mã định danh, tem QR – Phân quyền: Chỉ Quản trị Trường chính (Quản trị phân hiệu không có menu, BR-SYS-42); cấu hì…"
+ },
+ {
+  "id": "TC_TC14_04",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Cấu hình mã định danh, tem QR – Dữ liệu và nhật ký ghi đúng"
+ },
+ {
+  "id": "TC_TC14_05",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Ký hiệu mã thiết bị”"
+ },
+ {
+  "id": "TC_TC14_06",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Ký hiệu mã thiết bị”: 1–10 ký tự in hoa, số; khóa khi đã sinh mã (MSG-1127)"
+ },
+ {
+  "id": "TC_TC14_07",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Số đã dùng”"
+ },
+ {
+  "id": "TC_TC14_08",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Số đã dùng”: Chỉ được tăng"
+ },
+ {
+  "id": "TC_TC14_09",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Ký hiệu mã đầu tài liệu”"
+ },
+ {
+  "id": "TC_TC14_10",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Ký hiệu mã đầu tài liệu”: 1–10 ký tự in hoa, số; khóa khi đã sinh mã (MSG-1245); khác 2 ký hiệu…"
+ },
+ {
+  "id": "TC_TC14_11",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Số đã dùng (đầu tài liệu)”"
+ },
+ {
+  "id": "TC_TC14_12",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Số đã dùng (đầu tài liệu)”: Chỉ được tăng"
+ },
+ {
+  "id": "TC_TC14_13",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Ký hiệu mã độc giả”"
+ },
+ {
+  "id": "TC_TC14_14",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Ký hiệu mã độc giả”: Như trên"
+ },
+ {
+  "id": "TC_TC14_15",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Số đã dùng (độc giả)”"
+ },
+ {
+  "id": "TC_TC14_16",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Số đã dùng (độc giả)”: Chỉ được tăng"
+ },
+ {
+  "id": "TC_TC14_17",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Ký hiệu mã SGK”"
+ },
+ {
+  "id": "TC_TC14_18",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Ký hiệu mã SGK”: Như trên (MSG-1245, MSG-1241)"
+ },
+ {
+  "id": "TC_TC14_19",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Số đã dùng (SGK)”"
+ },
+ {
+  "id": "TC_TC14_20",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Số đã dùng (SGK)”: Chỉ được tăng"
+ },
+ {
+  "id": "TC_TC14_21",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Dán mã từng cuốn SGK”: Đổi khi đã có giao dịch: hỏi xác nhận, áp cho giao dịch sau (BR-SGK-0…"
+ },
+ {
+  "id": "TC_TC14_22",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “% dự phòng đề xuất mua SGK”"
+ },
+ {
+  "id": "TC_TC14_23",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “% dự phòng đề xuất mua SGK”: 0 → 50"
+ },
+ {
+  "id": "TC_TC14_24",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Loại mã vạch”"
+ },
+ {
+  "id": "TC_TC14_25",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Loại mã vạch”: QR / Code 128"
+ },
+ {
+  "id": "TC_TC14_26",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Bỏ trống trường bắt buộc “Khổ tem”"
+ },
+ {
+  "id": "TC_TC14_27",
+  "sheet": "QT-05_TC14_Cau_hinh_ma_dinh",
+  "name": "Mã định danh QR/Barcode – Ràng buộc “Khổ tem”: A4 65 tem (38 × 21 mm) / A4 40 tem (52 × 30 mm) / A4 24 tem (64 × 34…"
+ }
+]
